@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tall Tree of Eastern Washington | Spokane&rsquo;s Tree Service Since 1946</title>
+<meta name="description" content="Spokane's oldest tree service, family-run since 1946. Tree removal, trimming, stump grinding, and emergency work. Licensed, bonded, insured. Request a free quote or call (509) 747-8733.">
+<style>
+  :root{
+    --forest:#20402a; --forest-dk:#16301f; --moss:#4d7c47; --cream:#f7f5ee;
+    --ink:#212418; --muted:#5b6152; --line:#e3e0d3; --gold:#c8912e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;color:var(--forest);line-height:1.1}
+  .brand small{display:block;font-size:.7rem;font-weight:600;color:var(--gold);letter-spacing:.05em}
+  .brand .mark{width:36px;height:36px;border-radius:8px;background:var(--forest);color:var(--gold);display:grid;place-items:center;font-size:1.1rem}
+  .nav{display:flex;gap:26px;align-items:center;font-weight:600;font-size:.95rem}
+  .nav a{text-decoration:none;color:var(--muted)}
+  .nav a:hover{color:var(--forest)}
+  .call-btn{background:var(--gold);color:#2a1e07;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;white-space:nowrap}
+  .call-btn:hover{background:#b07e24}
+  @media(max-width:760px){.nav{display:none}}
+  .hero{position:relative;background:linear-gradient(140deg,var(--forest-dk),var(--forest) 60%,var(--moss));color:#fff;padding:80px 0 92px}
+  .hero .wrap{position:relative;z-index:1}
+  .badge{display:inline-block;background:rgba(200,145,46,.18);border:1px solid rgba(200,145,46,.5);color:#f2d9a5;padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;margin-bottom:20px}
+  .hero h1{font-size:2.95rem;line-height:1.08;font-weight:800;max-width:16ch}
+  .hero p.lede{font-size:1.2rem;margin:18px 0 30px;max-width:54ch;color:#e7efe5}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:15px 26px;border-radius:9px;text-decoration:none;font-weight:700;font-size:1.02rem}
+  .btn-gold{background:var(--gold);color:#2a1e07}
+  .btn-gold:hover{background:#b07e24}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .btn-ghost:hover{background:rgba(255,255,255,.18)}
+  .trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;font-size:.92rem;color:#dbe7d8}
+  .trust b{color:#fff}
+  @media(max-width:760px){.hero h1{font-size:2.1rem}.hero{padding:54px 0 64px}}
+  section{padding:70px 0}
+  .eyebrow{color:var(--moss);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+  h2{font-size:2rem;color:var(--forest);font-weight:800;margin-bottom:14px}
+  .lead{color:var(--muted);max-width:60ch;margin-bottom:38px;font-size:1.05rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.grid{grid-template-columns:1fr}}
+  .card{border:1px solid var(--line);border-radius:14px;padding:26px;background:#fff;transition:.2s}
+  .card:hover{box-shadow:0 10px 30px rgba(32,64,42,.10);transform:translateY(-3px)}
+  .card .ico{width:46px;height:46px;border-radius:10px;background:var(--cream);color:var(--forest);display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+  .card h3{font-size:1.15rem;color:var(--ink);margin-bottom:7px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .band{background:var(--cream)}
+  .why{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+  @media(max-width:820px){.why{grid-template-columns:1fr}}
+  .heritage{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:28px}
+  .heritage .yr{font-size:3rem;font-weight:800;color:var(--gold);line-height:1}
+  .heritage p{color:var(--muted);margin-top:10px}
+  ul.checks{list-style:none;margin-top:8px}
+  ul.checks li{padding:8px 0 8px 30px;position:relative;color:var(--ink)}
+  ul.checks li:before{content:"\2713";position:absolute;left:0;top:8px;color:var(--moss);font-weight:800}
+  .emerg{background:var(--forest-dk);color:#fff;text-align:center}
+  .emerg h2{color:#fff}
+  .emerg p{color:#cfe0cb;max-width:56ch;margin:0 auto 26px}
+  .quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+  @media(max-width:820px){.quote-grid{grid-template-columns:1fr}}
+  form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 12px 40px rgba(0,0,0,.05)}
+  .field{margin-bottom:16px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;font-size:1rem;font-family:inherit}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--moss);box-shadow:0 0 0 3px rgba(77,124,71,.15)}
+  button[type=submit]{width:100%;background:var(--gold);color:#2a1e07;border:none;padding:15px;border-radius:9px;font-size:1.05rem;font-weight:700;cursor:pointer}
+  button[type=submit]:hover{background:#b07e24}
+  .contact-lines{margin-top:6px}
+  .contact-lines .row{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+  .contact-lines .row .ic{color:var(--moss);font-size:1.2rem;width:24px}
+  .contact-lines .row b{display:block}
+  .contact-lines .row span{color:var(--muted);font-size:.95rem}
+  footer{background:var(--forest-dk);color:#cddcd0;padding:44px 0;font-size:.93rem}
+  .fgrid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px}
+  footer a{color:#fff;text-decoration:none;font-weight:700}
+  .fine{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);color:#9ab69f;font-size:.85rem}
+  .spec-note{background:#fbf1dc;border:1px dashed var(--gold);color:#7a5a12;padding:10px 16px;text-align:center;font-size:.85rem;font-weight:600}
+</style>
+</head>
+<body>
+<div class="spec-note">Spec preview built for Tall Tree of Eastern Washington &middot; not a live site &middot; content pulled from their public listings</div>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><span class="mark">&#127794;</span> <span>Tall Tree of Eastern Washington<small>SPOKANE SINCE 1946</small></span></div>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#heritage">Since 1946</a>
+      <a href="#emergency">Emergency</a>
+      <a href="#quote">Free Quote</a>
+    </nav>
+    <a class="call-btn" href="tel:+15097478733">&#9742; (509) 747-8733</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">Spokane&rsquo;s oldest tree service &middot; est. 1946</span>
+    <h1>Three generations of tree care in Spokane.</h1>
+    <p class="lede">Since 1946 we&rsquo;ve taken down the tough ones and cared for the ones worth keeping. Licensed, bonded, and insured, with the kind of judgment that only comes from decades on the saw.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="#quote">Request a free quote</a>
+      <a class="btn btn-ghost" href="tel:+15097478733">Call (509) 747-8733</a>
+    </div>
+    <div class="trust">
+      <div><b>Since 1946</b><br>Spokane&rsquo;s oldest</div>
+      <div><b>Licensed</b><br>#TALLTSW0440T</div>
+      <div><b>Bonded &amp; insured</b><br>for your protection</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Complete tree care for Spokane properties</h2>
+    <p class="lead">Any size removal, careful pruning, and healthy-tree care from arborists who have seen it all.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">&#129717;</div><h3>Tree Removal</h3><p>Any size removal, including dangerous and dead trees, handled with the care that eight decades teaches.</p></div>
+      <div class="card"><div class="ico">&#9986;</div><h3>Trimming &amp; Pruning</h3><p>Pruning to remove limbs damaged by disease, insects, or storms and keep your trees strong.</p></div>
+      <div class="card"><div class="ico">&#127807;</div><h3>Stump Grinding</h3><p>Stump removal and grinding to clear the way for new landscaping or a clean yard.</p></div>
+      <div class="card"><div class="ico">&#9889;</div><h3>Emergency Work</h3><p>Removal of branches and trunks that have fallen on homes and structures after a storm.</p></div>
+      <div class="card"><div class="ico">&#129440;</div><h3>Insect &amp; Disease</h3><p>Diagnosis and treatment of insect and disease problems before they take a tree down.</p></div>
+      <div class="card"><div class="ico">&#127968;</div><h3>Residential &amp; Commercial</h3><p>Homeowners and property managers across the greater Spokane area.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="heritage" class="band">
+  <div class="wrap why">
+    <div>
+      <div class="eyebrow">Since 1946</div>
+      <h2>Spokane&rsquo;s most reliable tree service, for good reason</h2>
+      <ul class="checks">
+        <li>The oldest tree service in Spokane &mdash; established 1946</li>
+        <li>Licensed (#TALLTSW0440T), bonded, and insured</li>
+        <li>Certified arborists who handle any size of removal</li>
+        <li>Straight answers and honest quotes &mdash; no upsell</li>
+        <li>Emergency response when a tree comes down</li>
+      </ul>
+    </div>
+    <div class="heritage">
+      <div class="yr">1946</div>
+      <p>Nearly 80 years caring for the trees of Spokane &mdash; through storms, seasons, and generations of local families.</p>
+    </div>
+  </div>
+</section>
+
+<section id="emergency" class="emerg">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--gold)">Storm damage?</div>
+    <h2>A tree on your house can&rsquo;t wait.</h2>
+    <p>When a trunk or heavy limb comes down on your home, call the crew Spokane has trusted since 1946. We&rsquo;ll get it off safely and clean it up.</p>
+    <a class="btn btn-gold" href="tel:+15097478733">Call now &middot; (509) 747-8733</a>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap quote-grid">
+    <div>
+      <div class="eyebrow">Free quote</div>
+      <h2>Request your free estimate</h2>
+      <p class="lead">Tell us what you&rsquo;re dealing with and we&rsquo;ll get back to you with a free, no-obligation quote. Prefer the phone? We answer.</p>
+      <div class="contact-lines">
+        <div class="row"><span class="ic">&#9742;</span><div><b>(509) 747-8733</b><span>Call for a free assessment</span></div></div>
+        <div class="row"><span class="ic">&#128205;</span><div><b>5309 W Government Way, Spokane, WA 99224</b><span>Serving the greater Spokane area</span></div></div>
+        <div class="row"><span class="ic">&#128737;</span><div><b>Licensed, bonded &amp; insured</b><span>License #TALLTSW0440T</span></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';">
+      <div class="field"><label>Your name</label><input type="text" placeholder="First and last name" required></div>
+      <div class="field"><label>Phone</label><input type="tel" placeholder="(509) 000-0000" required></div>
+      <div class="field"><label>Property address or neighborhood</label><input type="text" placeholder="e.g. South Hill, Spokane"></div>
+      <div class="field"><label>What do you need?</label>
+        <select>
+          <option>Tree removal</option>
+          <option>Trimming / pruning</option>
+          <option>Stump grinding</option>
+          <option>Insect / disease treatment</option>
+          <option>Storm / emergency</option>
+        </select>
+      </div>
+      <div class="field"><label>Details</label><textarea rows="3" placeholder="Size and number of trees, how close to the house, anything urgent..."></textarea></div>
+      <button type="submit">Request my free quote</button>
+      <p class="ok" style="display:none;color:var(--moss);font-weight:700;text-align:center;margin-top:14px">Thanks &mdash; we&rsquo;ll be in touch soon. (Demo form)</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="color:#fff;margin-bottom:8px"><span class="mark">&#127794;</span> <span style="color:#fff">Tall Tree of Eastern Washington<small>SPOKANE SINCE 1946</small></span></div>
+        <div>Spokane&rsquo;s oldest tree service, family-run since 1946.</div>
+      </div>
+      <div>
+        <div style="color:#fff;font-weight:700;margin-bottom:8px">Contact</div>
+        <div><a href="tel:+15097478733">(509) 747-8733</a></div>
+        <div>5309 W Government Way, Spokane, WA 99224</div>
+      </div>
+      <div>
+        <div style="color:#fff;font-weight:700;margin-bottom:8px">Services</div>
+        <div>Removal &middot; Trimming &middot; Stump grinding</div>
+        <div>Emergency &middot; Insect &amp; disease</div>
+      </div>
+    </div>
+    <div class="fine">&copy; 2026 Tall Tree of Eastern Washington &middot; License #TALLTSW0440T &middot; Licensed, bonded &amp; insured &middot; Spokane, WA</div>
+  </div>
+</footer>
+</body>
+</html>

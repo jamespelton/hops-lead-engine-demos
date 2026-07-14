@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thompson Tree Service | Spokane Valley Tree Removal, Pruning &amp; Land Clearing</title>
+<meta name="description" content="Locally owned Spokane Valley tree service since 2004. Tree removal, pruning, and lot and land clearing. 5-star rated. Call (509) 927-8733 for a free estimate.">
+<style>
+  :root{
+    --spruce:#26413c; --spruce-dk:#1a2e2a; --sage:#5a8a72; --bone:#f4f2ec;
+    --ink:#20241f; --muted:#586055; --line:#e2ded3; --orange:#e2661f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--spruce)}
+  .brand .mark{width:34px;height:34px;border-radius:8px;background:var(--spruce);color:#fff;display:grid;place-items:center;font-size:1.1rem}
+  .nav{display:flex;gap:26px;align-items:center;font-weight:600;font-size:.95rem}
+  .nav a{text-decoration:none;color:var(--muted)}
+  .nav a:hover{color:var(--spruce)}
+  .call-btn{background:var(--orange);color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;white-space:nowrap}
+  .call-btn:hover{background:#c4520f}
+  @media(max-width:760px){.nav{display:none}}
+  .hero{position:relative;background:linear-gradient(140deg,var(--spruce-dk),var(--spruce) 62%,var(--sage));color:#fff;padding:78px 0 90px}
+  .hero .wrap{position:relative;z-index:1}
+  .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.3px;margin-bottom:20px}
+  .hero h1{font-size:2.9rem;line-height:1.1;font-weight:800;max-width:16ch}
+  .hero p.lede{font-size:1.2rem;margin:18px 0 30px;max-width:52ch;color:#e6efe9}
+  .stars{color:#ffcf5c;letter-spacing:2px;font-size:1.1rem;margin-bottom:8px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:15px 26px;border-radius:9px;text-decoration:none;font-weight:700;font-size:1.02rem}
+  .btn-orange{background:var(--orange);color:#fff}
+  .btn-orange:hover{background:#c4520f}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .btn-ghost:hover{background:rgba(255,255,255,.18)}
+  .trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;font-size:.92rem;color:#dbe7e0}
+  .trust b{color:#fff}
+  @media(max-width:760px){.hero h1{font-size:2.1rem}.hero{padding:54px 0 64px}}
+  section{padding:70px 0}
+  .eyebrow{color:var(--sage);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+  h2{font-size:2rem;color:var(--spruce);font-weight:800;margin-bottom:14px}
+  .lead{color:var(--muted);max-width:60ch;margin-bottom:38px;font-size:1.05rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.grid{grid-template-columns:1fr}}
+  .card{border:1px solid var(--line);border-radius:14px;padding:26px;background:#fff;transition:.2s}
+  .card:hover{box-shadow:0 10px 30px rgba(38,65,60,.10);transform:translateY(-3px)}
+  .card .ico{width:46px;height:46px;border-radius:10px;background:var(--bone);color:var(--spruce);display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+  .card h3{font-size:1.15rem;color:var(--ink);margin-bottom:7px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .band{background:var(--bone)}
+  .why{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+  @media(max-width:820px){.why{grid-template-columns:1fr}}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .stat .n{font-size:2.1rem;font-weight:800;color:var(--spruce);line-height:1}
+  .stat .l{font-size:.9rem;color:var(--muted);margin-top:6px}
+  ul.checks{list-style:none;margin-top:8px}
+  ul.checks li{padding:8px 0 8px 30px;position:relative;color:var(--ink)}
+  ul.checks li:before{content:"\2713";position:absolute;left:0;top:8px;color:var(--sage);font-weight:800}
+  .review-band{background:var(--spruce-dk);color:#fff;text-align:center}
+  .review-band h2{color:#fff}
+  .quote-card{max-width:60ch;margin:0 auto;font-size:1.35rem;line-height:1.5;color:#eaf2ed;font-style:italic}
+  .quote-card .who{display:block;font-style:normal;font-size:.95rem;color:#9fc0b1;margin-top:16px}
+  .quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+  @media(max-width:820px){.quote-grid{grid-template-columns:1fr}}
+  form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 12px 40px rgba(0,0,0,.05)}
+  .field{margin-bottom:16px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;font-size:1rem;font-family:inherit}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px rgba(90,138,114,.15)}
+  button[type=submit]{width:100%;background:var(--orange);color:#fff;border:none;padding:15px;border-radius:9px;font-size:1.05rem;font-weight:700;cursor:pointer}
+  button[type=submit]:hover{background:#c4520f}
+  .contact-lines{margin-top:6px}
+  .contact-lines .row{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+  .contact-lines .row .ic{color:var(--sage);font-size:1.2rem;width:24px}
+  .contact-lines .row b{display:block}
+  .contact-lines .row span{color:var(--muted);font-size:.95rem}
+  footer{background:var(--spruce-dk);color:#cddcd4;padding:44px 0;font-size:.93rem}
+  .fgrid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px}
+  footer a{color:#fff;text-decoration:none;font-weight:700}
+  .fine{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);color:#9ab6ab;font-size:.85rem}
+  .spec-note{background:#fdefe4;border:1px dashed var(--orange);color:#7c3d13;padding:10px 16px;text-align:center;font-size:.85rem;font-weight:600}
+</style>
+</head>
+<body>
+<div class="spec-note">Spec preview built for Thompson Tree Service &middot; not a live site &middot; content pulled from their public listings</div>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><span class="mark">&#127795;</span> Thompson Tree Service</div>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Estimate</a>
+    </nav>
+    <a class="call-btn" href="tel:+15099278733">&#9742; (509) 927-8733</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">Locally owned in Spokane Valley since 2004</span>
+    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <h1>Tree removal and land clearing done right the first time.</h1>
+    <p class="lede">Polite, fast, and fair &mdash; that&rsquo;s what our customers say. From a single big removal to clearing a whole lot, Thompson gets it done and cleans up after.</p>
+    <div class="cta-row">
+      <a class="btn btn-orange" href="#quote">Get a free estimate</a>
+      <a class="btn btn-ghost" href="tel:+15099278733">Call (509) 927-8733</a>
+    </div>
+    <div class="trust">
+      <div><b>Since 2004</b><br>serving Spokane Valley</div>
+      <div><b>5-star rated</b><br>by local customers</div>
+      <div><b>Licensed hauler</b><br>USDOT 2903667</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>From one tree to a whole lot</h2>
+    <p class="lead">Residential and commercial tree work across Spokane Valley and the greater Spokane area.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">&#129717;</div><h3>Tree Removal</h3><p>Large and hazardous removals handled safely, including trees close to homes, fences, and lines.</p></div>
+      <div class="card"><div class="ico">&#9986;</div><h3>Pruning &amp; Trimming</h3><p>Shaping and thinning that keeps your trees healthy and your yard clear of dead or risky limbs.</p></div>
+      <div class="card"><div class="ico">&#127794;</div><h3>Lot &amp; Land Clearing</h3><p>Clearing overgrown lots and building sites down to a clean, workable piece of land.</p></div>
+      <div class="card"><div class="ico">&#127811;</div><h3>Ornamental Care</h3><p>Careful pruning and shaping of ornamental shrubs and specimen trees around your property.</p></div>
+      <div class="card"><div class="ico">&#128666;</div><h3>Haul-Away</h3><p>Licensed for hauling &mdash; we take the wood and debris with us and leave the site tidy.</p></div>
+      <div class="card"><div class="ico">&#127968;</div><h3>Residential &amp; Commercial</h3><p>Homeowners, property managers, and businesses across the Spokane Valley area.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="band">
+  <div class="wrap why">
+    <div>
+      <div class="eyebrow">Why Thompson</div>
+      <h2>Two decades of local, hands-on work</h2>
+      <ul class="checks">
+        <li>Family-run in Spokane Valley since 2004</li>
+        <li>Owner-operated &mdash; you deal with the person doing the work</li>
+        <li>Licensed hauler (USDOT 2903667) &mdash; debris leaves with us</li>
+        <li>Reasonable, honest pricing on every quote</li>
+        <li>Reliable cleanup so your yard looks better than before</li>
+      </ul>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">20+</div><div class="l">Years in business</div></div>
+      <div class="stat"><div class="n">5.0</div><div class="l">Customer rating</div></div>
+      <div class="stat"><div class="n">Local</div><div class="l">Spokane Valley owned</div></div>
+      <div class="stat"><div class="n">Full</div><div class="l">Cleanup &amp; haul-away</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="review-band">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#ffcf5c">What customers say</div>
+    <div class="stars" style="color:#ffcf5c;font-size:1.4rem;margin-bottom:14px">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <p class="quote-card">&ldquo;Hired them to remove a large tree. Polite, fast, very reasonable, and did a great job.&rdquo;<span class="who">&mdash; Verified local review</span></p>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap quote-grid">
+    <div>
+      <div class="eyebrow">Free estimate</div>
+      <h2>Tell us about the job</h2>
+      <p class="lead">Send a few details and we&rsquo;ll get right back to you with a free estimate. Or just call &mdash; you&rsquo;ll reach the owner, not a call center.</p>
+      <div class="contact-lines">
+        <div class="row"><span class="ic">&#9742;</span><div><b>(509) 927-8733</b><span>Call or text for a free estimate</span></div></div>
+        <div class="row"><span class="ic">&#128205;</span><div><b>10305 E Buckeye Ave, Spokane Valley, WA</b><span>Serving Spokane Valley &amp; greater Spokane</span></div></div>
+        <div class="row"><span class="ic">&#128736;</span><div><b>Licensed hauler &middot; USDOT 2903667</b><span>Residential &amp; commercial</span></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';">
+      <div class="field"><label>Your name</label><input type="text" placeholder="First and last name" required></div>
+      <div class="field"><label>Phone</label><input type="tel" placeholder="(509) 000-0000" required></div>
+      <div class="field"><label>Property address or neighborhood</label><input type="text" placeholder="e.g. Spokane Valley"></div>
+      <div class="field"><label>What do you need?</label>
+        <select>
+          <option>Tree removal</option>
+          <option>Pruning / trimming</option>
+          <option>Lot / land clearing</option>
+          <option>Ornamental / shrub care</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field"><label>Details</label><textarea rows="3" placeholder="How many trees, size, access, anything close to structures..."></textarea></div>
+      <button type="submit">Request my free estimate</button>
+      <p class="ok" style="display:none;color:var(--sage);font-weight:700;text-align:center;margin-top:14px">Thanks &mdash; we&rsquo;ll get right back to you. (Demo form)</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="color:#fff;margin-bottom:8px"><span class="mark">&#127795;</span> Thompson Tree Service</div>
+        <div>Locally owned tree care in Spokane Valley since 2004.</div>
+      </div>
+      <div>
+        <div style="color:#fff;font-weight:700;margin-bottom:8px">Contact</div>
+        <div><a href="tel:+15099278733">(509) 927-8733</a></div>
+        <div>10305 E Buckeye Ave, Spokane Valley, WA</div>
+      </div>
+      <div>
+        <div style="color:#fff;font-weight:700;margin-bottom:8px">Services</div>
+        <div>Tree removal &middot; Pruning &middot; Land clearing</div>
+        <div>Ornamental care &middot; Haul-away</div>
+      </div>
+    </div>
+    <div class="fine">&copy; 2026 Thompson Tree Service &middot; USDOT 2903667 &middot; Spokane Valley, WA</div>
+  </div>
+</footer>
+</body>
+</html>
